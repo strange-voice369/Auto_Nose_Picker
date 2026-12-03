@@ -1,0 +1,9 @@
+﻿*.jks
+*.keystore
+keystore.properties
+local.properties
+*.xapk
+phone-screenshots/
+inspection/
+.gradle/
+build/

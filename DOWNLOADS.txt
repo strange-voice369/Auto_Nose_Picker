@@ -1,0 +1,22 @@
+﻿FARE ASSIST — ANDROID DOWNLOADS
+
+apks/Fare-Assist-Lab-v2.4.apk
+Latest assistant. Install over the previous Lab version to retain settings.
+An 80 MVR minimum includes recognised fares of 80 and 100. This build improves
+fare recognition and adds exit diagnostics. The Redmi close/reopen accessibility
+failure is still unresolved pending device evidence; this is not a confirmed fix.
+
+apks/Driver-Offline-Demo-v1.0.apk
+Multi-screen local demo. Opens without login or activation; no live rides.
+
+apks/Ride-Offer-Lab-v2.1.apk
+Single-screen slider test with two recovered Avas gesture modes.
+
+DOWNLOAD ON YOUR PHONE
+Open this repository in the phone browser, open apks, choose the APK, and use
+Download / Download raw file. For a private repository, sign into GitHub first.
+Install from the completed download. Keep the same Lab package installed when
+updating. The SHA256SUMS.txt file lists checksums for these exact APKs.
+
+Original Avas APK/XAPK, decompiled code, screenshots and signing credentials
+are not included. These are independent test apps, not an activated Avas build.
